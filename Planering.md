@@ -1,3 +1,4 @@
+http://apionrails.icalialabs.com/book/chapter_one#code-project_initialization
 # Backend
 1. Lagra info om event
 2. Hämta info om event
